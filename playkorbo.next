@@ -1,9 +1,9 @@
 {
   "packageName": "bd.playkorbo.preview",
-  "versionCode": 24,
-  "versionName": "4.15",
-  "size": 84481252,
-  "sha256": "3ed7512af3a6432527c0765bd0606371c3f8451b4054c46891e10bead8fbf595",
+  "versionCode": 25,
+  "versionName": "4.16",
+  "size": 84485411,
+  "sha256": "b7efa1f069161d74d79da11d90b57a0c7ffbd836cc906907874af514434c6a3e",
   "storage": "release",
-  "notes": "In-app updates for PlayKorbo with package, version, file integrity and signing certificate checks."
+  "notes": "Choose YouTube resolution before downloading. Keep the original video title or filename when saving downloads."
 }
