@@ -1,9 +1,9 @@
 {
   "packageName": "bd.playkorbo.preview",
-  "versionCode": 31,
-  "versionName": "4.22",
+  "versionCode": 32,
+  "versionName": "4.23",
   "size": 84502251,
-  "sha256": "7990a4b9ad62466079b1ab0bfe03d4c2f23afb664f19313ead8e3d90de0bd3b8",
+  "sha256": "c726286c360b21244f3fffdf0e1a2fc781673b4f056f2f5968a34fe397d4857f",
   "storage": "release",
-  "notes": "Compact download notifications and notification settings. Show verified transfer totals and final saved file size."
+  "notes": "Verified video and audio transfer totals in the resolution list, downloads and notifications."
 }
