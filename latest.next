@@ -1,9 +1,9 @@
 {
   "packageName": "bd.clipnest.saver",
-  "versionCode": 15,
-  "versionName": "4.6",
-  "size": 82506584,
-  "sha256": "e8aa922304be15f407330ee780f16833f3c79ad4096553ec5130a9dcb07ce5fd",
+  "versionCode": 16,
+  "versionName": "4.7",
+  "size": 84448342,
+  "sha256": "8436513dfa14d0c03d72bd70409561b19bec070599f5eb515509250b25669f94",
   "storage": "release",
-  "notes": "Double-tap the left or right side to skip 10 seconds with animated arrows. Swipe up or down on the left for brightness or on the right for volume. Both show a centered level bar and number."
+  "notes": "New PlayKorbo opening animation with the mint logo and a smooth transition into your videos. Tap to skip. Shared links open directly."
 }
