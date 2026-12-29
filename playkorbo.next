@@ -1,9 +1,9 @@
 {
   "packageName": "bd.playkorbo.preview",
-  "versionCode": 28,
-  "versionName": "4.19",
-  "size": 84489581,
-  "sha256": "9af0e63093e00f078c3b2d40bf6f9030e3467d25c7b4c4999f00f3ecd3d54780",
+  "versionCode": 30,
+  "versionName": "4.21",
+  "size": 84498074,
+  "sha256": "d39a91f42451b59c2c983c425819531049a749f3c3dcc90c6c5fee1adc91842f",
   "storage": "release",
-  "notes": "Preview the YouTube thumbnail, duration, title and estimated file size before confirming your download."
+  "notes": "Background downloads, PlayKorbo logo, notification and lock screen pause and resume. Audio downloads and improved size display."
 }
