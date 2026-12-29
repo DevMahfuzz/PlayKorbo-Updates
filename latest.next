@@ -1,9 +1,9 @@
 {
   "packageName": "bd.clipnest.saver",
-  "versionCode": 14,
-  "versionName": "4.5",
-  "size": 82502488,
-  "sha256": "b90e2cc403335b23f2c804902e47cff55c1896972b33efdc45422387f68e48e9",
+  "versionCode": 15,
+  "versionName": "4.6",
+  "size": 82506584,
+  "sha256": "e8aa922304be15f407330ee780f16833f3c79ad4096553ec5130a9dcb07ce5fd",
   "storage": "release",
-  "notes": "New player menu: audio tracks, equalizer, Cast, trim, bookmarks, VR, AB Repeat, sleep timer, mirror, night mode, playlist controls and HW/SW decoding. Cast requires a compatible receiver on the same Wi-Fi."
+  "notes": "Double-tap the left or right side to skip 10 seconds with animated arrows. Swipe up or down on the left for brightness or on the right for volume. Both show a centered level bar and number."
 }
