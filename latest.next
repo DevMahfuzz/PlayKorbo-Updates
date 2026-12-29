@@ -1,9 +1,9 @@
 {
   "packageName": "bd.clipnest.saver",
-  "versionCode": 21,
-  "versionName": "4.12",
+  "versionCode": 22,
+  "versionName": "4.13",
   "size": 84468964,
-  "sha256": "c04449281bedfe30face95790b2c7fbb8679d2ce2cf7b842a105cdc24ae2bde7",
+  "sha256": "17f3ec5d8f1c627f5c21206607a6fb739a922694a7940395a5c506684b66e5d5",
   "storage": "release",
-  "notes": "Remove an active download with the trash button. See downloaded and total size, KB/s or MB/s, and estimated time remaining."
+  "notes": "Video thumbnails now load as you scroll. See your last playback time and progress, resume short clips and recognize finished videos by the Watched label."
 }
