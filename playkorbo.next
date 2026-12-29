@@ -1,9 +1,9 @@
 {
   "packageName": "bd.playkorbo.preview",
-  "versionCode": 27,
-  "versionName": "4.18",
-  "size": 84485411,
-  "sha256": "cb82af2f94ab443e8e2714a5a529168ec6d125c1685faa23ff654a1ba24d3b6b",
+  "versionCode": 28,
+  "versionName": "4.19",
+  "size": 84489581,
+  "sha256": "9af0e63093e00f078c3b2d40bf6f9030e3467d25c7b4c4999f00f3ecd3d54780",
   "storage": "release",
-  "notes": "Show YouTube quality labels and look for additional HD and 4K streams."
+  "notes": "Preview the YouTube thumbnail, duration, title and estimated file size before confirming your download."
 }
