@@ -1,9 +1,9 @@
 {
   "packageName": "bd.clipnest.saver",
-  "versionCode": 16,
-  "versionName": "4.7",
-  "size": 84448342,
-  "sha256": "8436513dfa14d0c03d72bd70409561b19bec070599f5eb515509250b25669f94",
+  "versionCode": 19,
+  "versionName": "4.10",
+  "size": 84460636,
+  "sha256": "6c6d3708ebc8d4124c2e7111e5856123e5829af21126a1f3ebc103abf2f967af",
   "storage": "release",
-  "notes": "New PlayKorbo opening animation with the mint logo and a smooth transition into your videos. Tap to skip. Shared links open directly."
+  "notes": "Updated light and dark themes for Videos, Downloader, Library and player menus. The two time labels now align with the player controls and have equal spacing on both sides of the progress bar."
 }
