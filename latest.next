@@ -1,9 +1,9 @@
 {
   "packageName": "bd.clipnest.saver",
-  "versionCode": 20,
-  "versionName": "4.11",
-  "size": 84460636,
-  "sha256": "88f1e485e41143237531090f8b0c84b49254aa79a89cfe66f1c9e00376fa525b",
+  "versionCode": 21,
+  "versionName": "4.12",
+  "size": 84468964,
+  "sha256": "c04449281bedfe30face95790b2c7fbb8679d2ce2cf7b842a105cdc24ae2bde7",
   "storage": "release",
-  "notes": "The opening animation now takes 3.2 seconds, one second less than before. Tap to skip it and go straight to your videos."
+  "notes": "Remove an active download with the trash button. See downloaded and total size, KB/s or MB/s, and estimated time remaining."
 }
