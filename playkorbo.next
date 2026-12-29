@@ -1,9 +1,9 @@
 {
   "packageName": "bd.playkorbo.preview",
-  "versionCode": 30,
-  "versionName": "4.21",
-  "size": 84498074,
-  "sha256": "d39a91f42451b59c2c983c425819531049a749f3c3dcc90c6c5fee1adc91842f",
+  "versionCode": 31,
+  "versionName": "4.22",
+  "size": 84502251,
+  "sha256": "7990a4b9ad62466079b1ab0bfe03d4c2f23afb664f19313ead8e3d90de0bd3b8",
   "storage": "release",
-  "notes": "Background downloads, PlayKorbo logo, notification and lock screen pause and resume. Audio downloads and improved size display."
+  "notes": "Compact download notifications and notification settings. Show verified transfer totals and final saved file size."
 }
