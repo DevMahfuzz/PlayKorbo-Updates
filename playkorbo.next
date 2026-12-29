@@ -1,9 +1,9 @@
 {
   "packageName": "bd.playkorbo.preview",
-  "versionCode": 26,
-  "versionName": "4.17",
+  "versionCode": 27,
+  "versionName": "4.18",
   "size": 84485411,
-  "sha256": "8773beb063698fd1d94fee4b254c5f9529e56110cc7419be39cd881b2f9fb774",
+  "sha256": "cb82af2f94ab443e8e2714a5a529168ec6d125c1685faa23ff654a1ba24d3b6b",
   "storage": "release",
-  "notes": "Smaller opening logo with adjusted spacing. Same colors and animation speed."
+  "notes": "Show YouTube quality labels and look for additional HD and 4K streams."
 }
