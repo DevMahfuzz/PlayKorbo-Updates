@@ -1,9 +1,9 @@
 {
   "packageName": "bd.clipnest.saver",
-  "versionCode": 19,
-  "versionName": "4.10",
+  "versionCode": 20,
+  "versionName": "4.11",
   "size": 84460636,
-  "sha256": "6c6d3708ebc8d4124c2e7111e5856123e5829af21126a1f3ebc103abf2f967af",
+  "sha256": "88f1e485e41143237531090f8b0c84b49254aa79a89cfe66f1c9e00376fa525b",
   "storage": "release",
-  "notes": "Updated light and dark themes for Videos, Downloader, Library and player menus. The two time labels now align with the player controls and have equal spacing on both sides of the progress bar."
+  "notes": "The opening animation now takes 3.2 seconds, one second less than before. Tap to skip it and go straight to your videos."
 }
