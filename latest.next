@@ -1,0 +1,9 @@
+{
+  "packageName": "bd.clipnest.saver",
+  "versionCode": 13,
+  "versionName": "4.4",
+  "size": 59751395,
+  "sha256": "9ce3abf2f07da104ad91aef30c97dbb3c28592a4825211dfb92144041bf7cf0a",
+  "storage": "release",
+  "notes": "Check for updates in Settings. Verify downloads before installing a new version."
+}
