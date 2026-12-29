@@ -1,9 +1,9 @@
 {
   "packageName": "bd.playkorbo.preview",
-  "versionCode": 25,
-  "versionName": "4.16",
+  "versionCode": 26,
+  "versionName": "4.17",
   "size": 84485411,
-  "sha256": "b7efa1f069161d74d79da11d90b57a0c7ffbd836cc906907874af514434c6a3e",
+  "sha256": "8773beb063698fd1d94fee4b254c5f9529e56110cc7419be39cd881b2f9fb774",
   "storage": "release",
-  "notes": "Choose YouTube resolution before downloading. Keep the original video title or filename when saving downloads."
+  "notes": "Smaller opening logo with adjusted spacing. Same colors and animation speed."
 }
