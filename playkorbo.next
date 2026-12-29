@@ -1,0 +1,9 @@
+{
+  "packageName": "bd.playkorbo.preview",
+  "versionCode": 24,
+  "versionName": "4.15",
+  "size": 84481252,
+  "sha256": "3ed7512af3a6432527c0765bd0606371c3f8451b4054c46891e10bead8fbf595",
+  "storage": "release",
+  "notes": "In-app updates for PlayKorbo with package, version, file integrity and signing certificate checks."
+}
