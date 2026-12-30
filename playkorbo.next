@@ -1,9 +1,9 @@
 {
   "packageName": "bd.playkorbo.preview",
-  "versionCode": 42,
-  "versionName": "4.33",
+  "versionCode": 43,
+  "versionName": "4.34",
   "size": 84531211,
-  "sha256": "052a8c9116287b274089ce712f06126109cdc003e3b07eeaf7eeaaf677ca9350",
+  "sha256": "f5be838d7a47135175e6b7cf5c371175e1cd84c889a961894693f694b13608d4",
   "storage": "release",
-  "notes": "Tap the headphones to listen in the background or on the lock screen. Return to video at the same position or save the full audio track as MP3."
+  "notes": "Volume and brightness indicators now appear above the audio player buttons, with a dark background for readability."
 }
