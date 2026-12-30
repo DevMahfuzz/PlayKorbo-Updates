@@ -1,9 +1,9 @@
 {
   "packageName": "bd.playkorbo.preview",
-  "versionCode": 40,
-  "versionName": "4.31",
+  "versionCode": 41,
+  "versionName": "4.32",
   "size": 84518846,
-  "sha256": "41266a63f63d5d3c87692fc7c0a2a5dd873cd956d7db751fbd5c3fa637ce8857",
+  "sha256": "c8a97cc1c7f641403d5386f9a663b73fe7dc59f43679a4f1582d69395810259e",
   "storage": "release",
-  "notes": "Download up to five videos at once. Set the limit in Settings, choose YouTube quality in advance and add more links while downloads run."
+  "notes": "Paste links to add videos automatically. Tap the cross next to the clipboard to clear the field without affecting downloads."
 }
