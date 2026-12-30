@@ -1,9 +1,9 @@
 {
   "packageName": "bd.playkorbo.preview",
-  "versionCode": 36,
-  "versionName": "4.27",
+  "versionCode": 37,
+  "versionName": "4.28",
   "size": 84506426,
-  "sha256": "b87b3f9200ef91ef3789fbe79aea16224679c893ae8c7f41df04fcf8936e67bd",
+  "sha256": "b7cc631af3d3f0ffebd7dace8fc1e94073bfb4cfdd5fea0485cded7a5f61f722",
   "storage": "release",
-  "notes": "Audio rows show estimated output sizes per format. Transfer progress shows source bytes. Saved files show actual size."
+  "notes": "Active downloads can appear as Android 16 Live Updates with progress and Pause. Manage Live updates from Settings. Placement depends on your phone."
 }
