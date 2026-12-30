@@ -1,9 +1,9 @@
 {
   "packageName": "bd.playkorbo.preview",
-  "versionCode": 41,
-  "versionName": "4.32",
-  "size": 84518846,
-  "sha256": "c8a97cc1c7f641403d5386f9a663b73fe7dc59f43679a4f1582d69395810259e",
+  "versionCode": 42,
+  "versionName": "4.33",
+  "size": 84531211,
+  "sha256": "052a8c9116287b274089ce712f06126109cdc003e3b07eeaf7eeaaf677ca9350",
   "storage": "release",
-  "notes": "Paste links to add videos automatically. Tap the cross next to the clipboard to clear the field without affecting downloads."
+  "notes": "Tap the headphones to listen in the background or on the lock screen. Return to video at the same position or save the full audio track as MP3."
 }
