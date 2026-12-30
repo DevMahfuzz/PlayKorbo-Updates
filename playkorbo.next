@@ -1,9 +1,9 @@
 {
   "packageName": "bd.playkorbo.preview",
-  "versionCode": 38,
-  "versionName": "4.29",
-  "size": 84510593,
-  "sha256": "7124ef0e0b59c93548837d858a41416093d72c7b19c15ebd4276fae64d272911",
+  "versionCode": 39,
+  "versionName": "4.30",
+  "size": 84514750,
+  "sha256": "d95dc02a5dde26b8e4e8508691c2732f83c3faa8db53e6f51f570a61c35a7977",
   "storage": "release",
-  "notes": "A moving mint border and download arrow now follow active downloads and link checks. Pause stops both effects. Resume restarts them."
+  "notes": "Tap + Add link to add multiple links, then start them together. Downloads run in order. Choose quality for each YouTube link or reuse it for the rest when available."
 }
