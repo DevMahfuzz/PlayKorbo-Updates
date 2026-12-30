@@ -1,9 +1,9 @@
 {
   "packageName": "bd.playkorbo.preview",
-  "versionCode": 34,
-  "versionName": "4.25",
-  "size": 84502251,
-  "sha256": "43d77850625e08910883b3bbe2dd5192ade0aa59934c2f92ba0d331431bc9cf7",
+  "versionCode": 35,
+  "versionName": "4.26",
+  "size": 84502330,
+  "sha256": "742999cc2a912ef8bb363b3c088906bc0d0f24d3d90897319a729d56735293ac",
   "storage": "release",
-  "notes": "Check direct stream lengths and equivalent formats. Show source transfer and saved file sizes separately."
+  "notes": "Simplified Video and Audio only headings in the resolution picker."
 }
