@@ -1,9 +1,9 @@
 {
   "packageName": "bd.playkorbo.preview",
-  "versionCode": 37,
-  "versionName": "4.28",
-  "size": 84506426,
-  "sha256": "b7cc631af3d3f0ffebd7dace8fc1e94073bfb4cfdd5fea0485cded7a5f61f722",
+  "versionCode": 38,
+  "versionName": "4.29",
+  "size": 84510593,
+  "sha256": "7124ef0e0b59c93548837d858a41416093d72c7b19c15ebd4276fae64d272911",
   "storage": "release",
-  "notes": "Active downloads can appear as Android 16 Live Updates with progress and Pause. Manage Live updates from Settings. Placement depends on your phone."
+  "notes": "A moving mint border and download arrow now follow active downloads and link checks. Pause stops both effects. Resume restarts them."
 }
