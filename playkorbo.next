@@ -1,9 +1,9 @@
 {
   "packageName": "bd.playkorbo.preview",
-  "versionCode": 48,
-  "versionName": "4.39",
-  "size": 84539403,
-  "sha256": "17e86d64199e1e4160d4f9c6376c131bbcda824a34b44d3bb973005bafbfe364",
+  "versionCode": 49,
+  "versionName": "4.40",
+  "size": 84543499,
+  "sha256": "a186bf9c428b57269aa31aeed6b5e3c5dd2ccfe4254cf0cb6e1e198408b442c2",
   "storage": "release",
-  "notes": "Save ZIP, RAR, PDF, APK, photos and other files from direct HTTPS links. Browse files in Library and extract a video from a supported ZIP."
+  "notes": "Select all videos in a ZIP or check individual videos. See the selected size and follow extraction progress for the whole batch."
 }
