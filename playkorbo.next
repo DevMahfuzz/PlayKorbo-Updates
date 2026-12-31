@@ -1,9 +1,9 @@
 {
   "packageName": "bd.playkorbo.preview",
-  "versionCode": 43,
-  "versionName": "4.34",
+  "versionCode": 44,
+  "versionName": "4.35",
   "size": 84531211,
-  "sha256": "f5be838d7a47135175e6b7cf5c371175e1cd84c889a961894693f694b13608d4",
+  "sha256": "31988d18852fe67e73e76ab60cdc65df7269f87322c542318976fe9cee34c93b",
   "storage": "release",
-  "notes": "Volume and brightness indicators now appear above the audio player buttons, with a dark background for readability."
+  "notes": "When locked, only playback time and progress stay visible. Tap to show Unlock. Set the auto-hide delay for player controls and Unlock in Settings or the player menu. Default is 5 seconds."
 }
