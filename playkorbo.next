@@ -1,9 +1,9 @@
 {
   "packageName": "bd.playkorbo.preview",
-  "versionCode": 46,
-  "versionName": "4.37",
+  "versionCode": 47,
+  "versionName": "4.38",
   "size": 84531211,
-  "sha256": "1489c1a46ac42ca5ba99c52f7cc91c6358c00694ee4a81fa0415759b783cc4b7",
+  "sha256": "8e06145b2710a99c8fdc27457a9ae35a188cdaa02a810bf971302a79b69097c8",
   "storage": "release",
-  "notes": "The timeline, both timestamps and Unlock now hide together after your Auto-hide controls delay. Tap to show them again without unlocking."
+  "notes": "Removed the dark band behind the locked timeline. The progress line, timestamps and auto-hide settings are unchanged."
 }
