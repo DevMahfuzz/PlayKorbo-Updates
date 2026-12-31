@@ -1,9 +1,9 @@
 {
   "packageName": "bd.playkorbo.preview",
-  "versionCode": 44,
-  "versionName": "4.35",
+  "versionCode": 45,
+  "versionName": "4.36",
   "size": 84531211,
-  "sha256": "31988d18852fe67e73e76ab60cdc65df7269f87322c542318976fe9cee34c93b",
+  "sha256": "ba5be3770d8956d5fb288475c39f65e92773349b101178f198c0706b2392d83a",
   "storage": "release",
-  "notes": "When locked, only playback time and progress stay visible. Tap to show Unlock. Set the auto-hide delay for player controls and Unlock in Settings or the player menu. Default is 5 seconds."
+  "notes": "Lower player brightness to 1% with a swipe on the left or the Brightness slider. The player menu shows the current percentage."
 }
