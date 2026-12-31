@@ -1,9 +1,9 @@
 {
   "packageName": "bd.playkorbo.preview",
-  "versionCode": 47,
-  "versionName": "4.38",
-  "size": 84531211,
-  "sha256": "8e06145b2710a99c8fdc27457a9ae35a188cdaa02a810bf971302a79b69097c8",
+  "versionCode": 48,
+  "versionName": "4.39",
+  "size": 84539403,
+  "sha256": "17e86d64199e1e4160d4f9c6376c131bbcda824a34b44d3bb973005bafbfe364",
   "storage": "release",
-  "notes": "Removed the dark band behind the locked timeline. The progress line, timestamps and auto-hide settings are unchanged."
+  "notes": "Save ZIP, RAR, PDF, APK, photos and other files from direct HTTPS links. Browse files in Library and extract a video from a supported ZIP."
 }
