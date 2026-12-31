@@ -1,9 +1,9 @@
 {
   "packageName": "bd.playkorbo.preview",
-  "versionCode": 45,
-  "versionName": "4.36",
+  "versionCode": 46,
+  "versionName": "4.37",
   "size": 84531211,
-  "sha256": "ba5be3770d8956d5fb288475c39f65e92773349b101178f198c0706b2392d83a",
+  "sha256": "1489c1a46ac42ca5ba99c52f7cc91c6358c00694ee4a81fa0415759b783cc4b7",
   "storage": "release",
-  "notes": "Lower player brightness to 1% with a swipe on the left or the Brightness slider. The player menu shows the current percentage."
+  "notes": "The timeline, both timestamps and Unlock now hide together after your Auto-hide controls delay. Tap to show them again without unlocking."
 }
