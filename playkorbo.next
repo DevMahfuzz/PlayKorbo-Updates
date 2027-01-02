@@ -1,9 +1,9 @@
 {
   "packageName": "bd.playkorbo.preview",
-  "versionCode": 49,
-  "versionName": "4.40",
+  "versionCode": 50,
+  "versionName": "4.41",
   "size": 84543499,
-  "sha256": "a186bf9c428b57269aa31aeed6b5e3c5dd2ccfe4254cf0cb6e1e198408b442c2",
+  "sha256": "5310fc5ab549c75c1a814c309acd870da9354e3e69e5dc33f3b572a2ae998e4a",
   "storage": "release",
-  "notes": "Select all videos in a ZIP or check individual videos. See the selected size and follow extraction progress for the whole batch."
+  "notes": "When locked, tap to show Unlock and the timeline. Tap again to hide both immediately. Your auto-hide setting stays the same."
 }
